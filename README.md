@@ -66,6 +66,7 @@ These prompts rely on your AI tool reviewing its own work, which is a good start
 
 - [Production-ready check](https://github.com/qualityclouds/Skill-production-ready-check) is a free Agent Skill that scores your project from 0 to 100. No account needed.
 - [State of AI code 2026](https://github.com/qualityclouds/state-of-ai-code-2026) is our open dataset of 424 AI-generated projects, if you want to see which problems come up most often.
+- [website-security-checklist](https://github.com/saahilgoel/website-security-checklist) is a free MIT checklist and passive `check.sh` for the deployed site: HTTPS/TLS, security headers, exposed `.env`/`.git` files, cookies and CORS. Pairs with the prompts above, which review the code. (Maintained by the Rootscan team.)
 
 ## About
 
